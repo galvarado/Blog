@@ -14,6 +14,8 @@ Lo frustrante no es que no tenga la información, es que teniéndola no parece a
 
 Esto tiene que ver con la diferencia entre la ventana de contexto de un modelo y una memoria de largo plazo. La ventana de contexto le permite trabajar con lo que tiene a mano en ese momento, pero no garantiza que conserve lo aprendido entre sesiones ni que pueda recuperar todos los detalles después de una compactación. Y encontrar un fragmento del pasado no es lo mismo que reconstruir el criterio con el que se tomó esa decisión.
 
+<img src="/uploads/contexto-activo-memoria-largo-plazo.png" alt="Contexto activo y memoria de largo plazo: la ventana de contexto contiene la información de la sesión actual y no garantiza recordar otras sesiones ni todos los detalles tras una compactación; la memoria de largo plazo conserva información fuera de la sesión para recuperarla después. Recuperar un fragmento («No usar GraphQL») no es lo mismo que entender la decisión: sus razones, alternativas y evidencia." style="max-width: 560px; width: 100%; display: block; margin: 1.5rem auto;">
+
 Una herramienta que me parece interesante para abordar este problema es [MemPalace](https://github.com/MemPalace/mempalace), un proyecto open source que ha llamado bastante la atención este año. Quiero hablar de cómo funciona, cómo podemos integrarlo a nuestro flujo de desarrollo con agentes y qué tanto hay de cierto detrás de los resultados que presenta.
 
 ## La memoria como parte del context engineering
